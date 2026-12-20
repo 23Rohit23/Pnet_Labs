@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lab name="StaticRouting" version="1" scripttimeout="300" password="" author="1" countdown="60" darkmode="" mode3d="" nogrid="" joinable="2" joinable_emails="1" openable="2" openable_emails="1" editable="2" editable_emails="1" multi_config_active="">
+  <topology>
+    <nodes>
+      <node id="4" type="qemu" template="linux" config="0" config_script="" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Desktop_linux.png" image="linux-slax" left="294" name="Linux4" top="462" size="0" console="vnc" ethernet="1" nvram="0" ram="512" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="e31a4f38-b036-45a3-893e-4b239ff5c5ea" firstmac="" first_nic="" qemu_options="-machine type=pc,accel=kvm -vga virtio -usbdevice tablet -boot order=cd" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="virtio-net-pci" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="e0" type="ethernet" network_id="4" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="5" type="qemu" template="linux" config="0" config_script="" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Desktop_linux.png" image="linux-slax" left="504" name="Linux5" top="462" size="0" console="vnc" ethernet="1" nvram="0" ram="512" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="b72a2c51-6975-4532-8bd1-9b2bc2202420" firstmac="" first_nic="" qemu_options="-machine type=pc,accel=kvm -vga virtio -usbdevice tablet -boot order=cd" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="virtio-net-pci" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="e0" type="ethernet" network_id="5" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="6" type="qemu" template="linux" config="0" config_script="" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Desktop_linux.png" image="linux-slax" left="822" name="Linux6" top="462" size="0" console="vnc" ethernet="1" nvram="0" ram="512" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="893ae502-4f16-45ae-9674-b03da71aa34e" firstmac="" first_nic="" qemu_options="-machine type=pc,accel=kvm -vga virtio -usbdevice tablet -boot order=cd" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="virtio-net-pci" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="e0" type="ethernet" network_id="8" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="7" type="qemu" template="linux" config="0" config_script="" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Desktop_linux.png" image="linux-slax" left="933" name="Linux7" top="459" size="0" console="vnc" ethernet="1" nvram="0" ram="512" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="8da9ad35-e3c3-4ea9-9c61-7252a3d56475" firstmac="" first_nic="" qemu_options="-machine type=pc,accel=kvm -vga virtio -usbdevice tablet -boot order=cd" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="virtio-net-pci" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="e0" type="ethernet" network_id="10" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="8" type="qemu" template="linux" config="0" config_script="" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Desktop_linux.png" image="linux-slax" left="1122" name="Linux8" top="459" size="0" console="vnc" ethernet="1" nvram="0" ram="512" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="0224f4b6-ca17-40a3-81a7-50c569705a67" firstmac="" first_nic="" qemu_options="-machine type=pc,accel=kvm -vga virtio -usbdevice tablet -boot order=cd" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="virtio-net-pci" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="e0" type="ethernet" network_id="11" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="9" type="qemu" template="linux" config="0" config_script="" script_timeout="1200" config_data="" multi_config="W10=" delay="0" icon="Desktop_linux.png" image="linux-slax" left="633" name="Linux9" top="465" size="0" console="vnc" ethernet="1" nvram="0" ram="512" serial="0" idlepc="0x0" cpu="1" cpulimit="1" uuid="ef65e282-4c2f-446a-859c-309c63a995f5" firstmac="" first_nic="" qemu_options="-machine type=pc,accel=kvm -vga virtio -usbdevice tablet -boot order=cd" qemu_version="2.12.0" qemu_arch="x86_64" qemu_nic="virtio-net-pci" username="" password="" eth_format="" console_2nd="" map_port="" map_port_2nd="">
+        <interface id="0" name="e0" type="ethernet" network_id="7" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="1" type="dynamips" template="c3725" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="c3725-adventerprisek9-mz.124-15.T14.image" left="399" name="Router1" top="204" size="0" console="" ethernet="0" nvram="128" ram="256" serial="0" idlepc="0x60bf8288" cpu="0" cpulimit="1" dynamips_options="-P 3725 -o 4 -c 0x2102 -X --disk0 128 --disk1 128" slot1="NM-1FE-TX" slot2="" wic1="" wic2="" wic3="">
+        <interface id="0" name="fa0/0" type="ethernet" network_id="1" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="1" name="fa0/1" type="ethernet" network_id="6" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="2" type="dynamips" template="c3725" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="c3725-adventerprisek9-mz.124-15.T14.image" left="717" name="Router2" top="204" size="0" console="" ethernet="0" nvram="128" ram="256" serial="0" idlepc="0x60bf8288" cpu="0" cpulimit="1" dynamips_options="-P 3725 -o 4 -c 0x2102 -X --disk0 128 --disk1 128" slot1="NM-1FE-TX" slot2="" wic1="" wic2="" wic3="">
+        <interface id="0" name="fa0/0" type="ethernet" network_id="2" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="1" name="fa0/1" type="ethernet" network_id="6" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="16" name="fa1/0" type="ethernet" network_id="9" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="3" type="dynamips" template="c3725" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="c3725-adventerprisek9-mz.124-15.T14.image" left="1020" name="Router3" top="204" size="0" console="" ethernet="0" nvram="128" ram="256" serial="0" idlepc="0x60bf8288" cpu="0" cpulimit="1" dynamips_options="-P 3725 -o 4 -c 0x2102 -X --disk0 128 --disk1 128" slot1="NM-1FE-TX" slot2="" wic1="" wic2="" wic3="">
+        <interface id="0" name="fa0/0" type="ethernet" network_id="3" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="1" name="fa0/1" type="ethernet" network_id="9" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="10" type="iol" template="iol" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Switch Blue.png" image="i86bi_linux_l2-ipbasek9-ms.high_iron_aug9_2017b.bin" left="390" name="Switch10" top="312" size="0" console="" ethernet="2" nvram="1024" ram="512" serial="0" idlepc="0x0" cpu="0" cpulimit="1" iol_options="" keepalive="0">
+        <interface id="0" name="e0/0" type="ethernet" network_id="1" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="16" name="e0/1" type="ethernet" network_id="4" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="32" name="e0/2" type="ethernet" network_id="5" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="11" type="iol" template="iol" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Switch Blue.png" image="i86bi_linux_l2-ipbasek9-ms.high_iron_aug9_2017b.bin" left="723" name="Switch11" top="324" size="0" console="" ethernet="2" nvram="1024" ram="512" serial="0" idlepc="0x0" cpu="0" cpulimit="1" iol_options="" keepalive="0">
+        <interface id="0" name="e0/0" type="ethernet" network_id="2" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="16" name="e0/1" type="ethernet" network_id="7" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="32" name="e0/2" type="ethernet" network_id="8" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="12" type="iol" template="iol" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Switch Blue.png" image="i86bi_linux_l2-ipbasek9-ms.high_iron_aug9_2017b.bin" left="1026" name="Switch12" top="309" size="0" console="" ethernet="2" nvram="1024" ram="512" serial="0" idlepc="0x0" cpu="0" cpulimit="1" iol_options="" keepalive="0">
+        <interface id="0" name="e0/0" type="ethernet" network_id="3" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="16" name="e0/1" type="ethernet" network_id="10" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+        <interface id="32" name="e0/2" type="ethernet" network_id="11" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+    </nodes>
+    <networks>
+      <network id="6" type="bridge" name="Router1iface_1" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="9" type="bridge" name="Router2iface_16" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="1" type="bridge" name="Router1iface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="2" type="bridge" name="Router2iface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="3" type="bridge" name="Router3iface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="4" type="bridge" name="Switch10iface_16" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="5" type="bridge" name="Switch10iface_32" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="7" type="bridge" name="Switch11iface_16" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="8" type="bridge" name="Switch11iface_32" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="10" type="bridge" name="Switch12iface_16" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="11" type="bridge" name="Switch12iface_32" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+    </networks>
+  </topology>
+  <objects>
+    <textobjects>
+      <textobject id="1" name="txt 1" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MSUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMHVpLXNlbGVjdGVkJTIwanRrLWRyYWctc2VsZWN0ZWQlMjBkcmFnc3RvcHBlZCUyMiUyMGRhdGEtcGF0aCUzRCUyMjElMjIlMjBzdHlsZSUzRCUyMnBvc2l0aW9uJTNBJTIwYWJzb2x1dGUlM0IlMjBkaXNwbGF5JTNBJTIwYmxvY2slM0IlMjB0b3AlM0ElMjA1MjVweCUzQiUyMGxlZnQlM0ElMjAzOTBweCUzQiUyMHdpZHRoJTNBJTIwMTEwcHglM0IlMjBoZWlnaHQlM0ElMjAyN3B4JTNCJTIwY3Vyc29yJTNBJTIwbW92ZSUzQiUyMHotaW5kZXglM0ElMjAxMDAxJTNCJTIyJTNFJTNDcCUyMHBvc2l0aW9uYWJsZSUzRCUyMnRydWUlMjIlM0UxOTIuMTY4LjEuMCUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+      <textobject id="2" name="txt 2" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MiUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMHVpLXNlbGVjdGVkJTIwanRrLWRyYWctc2VsZWN0ZWQlMjBkcmFnc3RvcHBlZCUyMiUyMGRhdGEtcGF0aCUzRCUyMjIlMjIlMjBzdHlsZSUzRCUyMnBvc2l0aW9uJTNBJTIwYWJzb2x1dGUlM0IlMjBkaXNwbGF5JTNBJTIwYmxvY2slM0IlMjB0b3AlM0ElMjA1MjhweCUzQiUyMGxlZnQlM0ElMjA3MTRweCUzQiUyMHdpZHRoJTNBJTIwMTA0cHglM0IlMjBoZWlnaHQlM0ElMjAzOXB4JTNCJTIwY3Vyc29yJTNBJTIwbW92ZSUzQiUyMHotaW5kZXglM0ElMjAxMDAxJTNCJTIyJTNFJTNDcCUyMHBvc2l0aW9uYWJsZSUzRCUyMnRydWUlMjIlM0UxOTIuMTY4LjIuMCUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+      <textobject id="3" name="txt 3" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MyUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMHVpLXNlbGVjdGVkJTIwanRrLWRyYWctc2VsZWN0ZWQlMjBkcmFnc3RvcHBlZCUyMiUyMGRhdGEtcGF0aCUzRCUyMjMlMjIlMjBzdHlsZSUzRCUyMnBvc2l0aW9uJTNBJTIwYWJzb2x1dGUlM0IlMjBkaXNwbGF5JTNBJTIwYmxvY2slM0IlMjB0b3AlM0ElMjA1MjhweCUzQiUyMGxlZnQlM0ElMjAxMDE3cHglM0IlMjB3aWR0aCUzQSUyMDEwMnB4JTNCJTIwaGVpZ2h0JTNBJTIwNDZweCUzQiUyMGN1cnNvciUzQSUyMG1vdmUlM0IlMjB6LWluZGV4JTNBJTIwMTAwMSUzQiUyMiUzRSUzQ3AlMjBwb3NpdGlvbmFibGUlM0QlMjJ0cnVlJTIyJTNFMTkyLjE2OC4zLjAlM0MlMkZwJTNFJTNDJTJGZGl2JTNF</data>
+      </textobject>
+      <textobject id="4" name="txt 4" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0NCUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMHVpLXNlbGVjdGVkJTIwanRrLWRyYWctc2VsZWN0ZWQlMjBkcmFnc3RvcHBlZCUyMiUyMGRhdGEtcGF0aCUzRCUyMjQlMjIlMjBzdHlsZSUzRCUyMnBvc2l0aW9uJTNBJTIwYWJzb2x1dGUlM0IlMjBkaXNwbGF5JTNBJTIwYmxvY2slM0IlMjB0b3AlM0ElMjAxOTVweCUzQiUyMGxlZnQlM0ElMjA1MzRweCUzQiUyMHdpZHRoJTNBJTIwNzJweCUzQiUyMGhlaWdodCUzQSUyMDQ1cHglM0IlMjBjdXJzb3IlM0ElMjBtb3ZlJTNCJTIwei1pbmRleCUzQSUyMDEwMDElM0IlMjIlM0UlM0NwJTIwcG9zaXRpb25hYmxlJTNEJTIydHJ1ZSUyMiUzRTEuMC4wLjAlM0MlMkZwJTNFJTNDJTJGZGl2JTNF</data>
+      </textobject>
+      <textobject id="5" name="txt 5" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0NSUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMHVpLXNlbGVjdGVkJTIwanRrLWRyYWctc2VsZWN0ZWQlMjBkcmFnc3RvcHBlZCUyMiUyMGRhdGEtcGF0aCUzRCUyMjUlMjIlMjBzdHlsZSUzRCUyMnBvc2l0aW9uJTNBJTIwYWJzb2x1dGUlM0IlMjBkaXNwbGF5JTNBJTIwYmxvY2slM0IlMjB0b3AlM0ElMjAxODBweCUzQiUyMGxlZnQlM0ElMjA4NjdweCUzQiUyMHdpZHRoJTNBJTIwNzVweCUzQiUyMGhlaWdodCUzQSUyMDQycHglM0IlMjBjdXJzb3IlM0ElMjBtb3ZlJTNCJTIwei1pbmRleCUzQSUyMDEwMDElM0IlMjIlM0UlM0NwJTIwcG9zaXRpb25hYmxlJTNEJTIydHJ1ZSUyMiUzRTIuMC4wLjAlM0MlMkZwJTNFJTNDJTJGZGl2JTNF</data>
+      </textobject>
+    </textobjects>
+  </objects>
+</lab>
